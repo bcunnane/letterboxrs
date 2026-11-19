@@ -1,4 +1,8 @@
 user,slug,rating
+BC,i-play-rocky,4.0
+BC,antz,3.0
+BC,wild-horse-nine,4.5
+BC,godzilla-minus-zero,3.0
 BC,sense-and-sensibility-2026,4.0
 BC,the-only-living-pickpocket-in-new-york,2.0
 BC,the-hunger-games,5.0
@@ -67,10 +71,8 @@ BC,perfect-blue,3.0
 BC,the-town,4.0
 BC,weapons-2025,3.5
 BC,zootopia-2,2.5
-BC,kokuho,4.0
-BC,cutting-through-rocks,4.0
-BC,sirat-2025,2.5
-BC,nirvanna-the-band-the-show-the-movie,4.0
+CA,the-end-of-oak-street,2.0
+CA,paper-tiger-2026,4.5
 CA,the-shining,5.0
 CA,la-bola-negra,4.5
 CA,wildwood-2026,3.5
@@ -141,8 +143,6 @@ CA,project-hail-mary,3.5
 CA,birth-2004,4.5
 CA,sexy-beast,4.0
 CA,undertone-2025,2.5
-CA,weapons-2025,4.0
-CA,caught-by-the-tides,3.0
 DN,freakier-friday,3.0
 DN,how-to-train-your-dragon-2025,3.5
 DN,killers-of-the-flower-moon,4.0
@@ -274,6 +274,9 @@ KH,abigail-2024,2.5
 KH,if-2024,2.0
 KH,how-to-date-billy-walsh,1.0
 KH,snack-shack,3.0
+MF,i-play-rocky,3.5
+MF,wild-horse-nine,4.5
+MF,godzilla-minus-zero,2.5
 MF,sense-and-sensibility-2026,4.0
 MF,the-only-living-pickpocket-in-new-york,2.5
 MF,the-hunger-games,5.0
@@ -343,9 +346,6 @@ MF,blade-runner-2049,4.0
 MF,noah-kahan-out-of-body,3.5
 MF,the-end-of-the-tour,3.5
 MF,apocalypse-now,4.5
-MF,erupcja,4.0
-MF,half-nelson,1.5
-MF,hamlet-2025,4.0
 MT,carry-on-2024,1.0
 MT,wicked-2024,5.0
 MT,interstellar,4.0
@@ -359,6 +359,8 @@ MT,knives-out-2019,3.5
 MT,dune-2021,5.0
 MT,oppenheimer-2023,4.5
 MT,barbie,5.0
+NB,the-end-of-oak-street,2.5
+NB,paper-tiger-2026,4.0
 NB,the-shining,5.0
 NB,la-bola-negra,5.0
 NB,godzilla-minus-zero,4.0
@@ -429,8 +431,6 @@ NB,we-live-in-time,3.5
 NB,the-machinist,4.0
 NB,wuthering-heights-2026,2.0
 NB,the-fall,4.0
-NB,in-the-mood-for-love,5.0
-NB,hokum,4.0
 RZ,blue-moon-2025,4.0
 RZ,train-dreams,3.5
 RZ,the-secret-agent-2025,5.0
@@ -496,6 +496,8 @@ RZ,longlegs,3.5
 RZ,sing-sing-2023,4.0
 RZ,kinds-of-kindness,3.0
 RZ,challengers,4.0
+TA,lost-in-translation,3.5
+TA,o-brother-where-art-thou,4.0
 TA,godzilla-minus-zero,3.0
 TA,once-upon-a-time-in-hollywood,4.5
 TA,clayface,4.0
@@ -566,6 +568,17 @@ TA,the-testament-of-ann-lee,4.0
 TA,avatar-fire-and-ash,4.0
 TA,the-smashing-machine-2025,2.5
 TA,the-rip-2026,2.5
+BC,kokuho,4.0
+BC,cutting-through-rocks,4.0
+BC,sirat-2025,2.5
+BC,nirvanna-the-band-the-show-the-movie,4.0
+CA,weapons-2025,4.0
+CA,caught-by-the-tides,3.0
+MF,erupcja,4.0
+MF,half-nelson,1.5
+MF,hamlet-2025,4.0
+NB,in-the-mood-for-love,5.0
+NB,hokum,4.0
 TA,the-housemaid-2025,2.5
 TA,splitsville,4.0
 BC,the-alabama-solution,5.0
