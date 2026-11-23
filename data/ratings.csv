@@ -1,4 +1,6 @@
 user,slug,rating
+BC,paper-tiger-2026,4.0
+BC,the-invite-2026,3.0
 BC,i-play-rocky,4.0
 BC,antz,3.0
 BC,wild-horse-nine,4.5
@@ -69,8 +71,6 @@ BC,10-things-i-hate-about-you,4.0
 BC,the-drama,3.5
 BC,perfect-blue,3.0
 BC,the-town,4.0
-BC,weapons-2025,3.5
-BC,zootopia-2,2.5
 CA,the-end-of-oak-street,2.0
 CA,paper-tiger-2026,4.5
 CA,the-shining,5.0
@@ -274,6 +274,8 @@ KH,abigail-2024,2.5
 KH,if-2024,2.0
 KH,how-to-date-billy-walsh,1.0
 KH,snack-shack,3.0
+MF,paper-tiger-2026,3.5
+MF,the-invite-2026,3.5
 MF,i-play-rocky,3.5
 MF,wild-horse-nine,4.5
 MF,godzilla-minus-zero,2.5
@@ -344,8 +346,6 @@ MF,the-devil-wears-prada,4.0
 MF,when-harry-met-sally,4.5
 MF,blade-runner-2049,4.0
 MF,noah-kahan-out-of-body,3.5
-MF,the-end-of-the-tour,3.5
-MF,apocalypse-now,4.5
 MT,carry-on-2024,1.0
 MT,wicked-2024,5.0
 MT,interstellar,4.0
@@ -496,6 +496,11 @@ RZ,longlegs,3.5
 RZ,sing-sing-2023,4.0
 RZ,kinds-of-kindness,3.0
 RZ,challengers,4.0
+TA,the-hunger-games-sunrise-on-the-reaping,2.5
+TA,carlitos-way,4.5
+TA,eastern-promises,4.5
+TA,goldfinger,4.0
+TA,after-hours,4.0
 TA,lost-in-translation,3.5
 TA,o-brother-where-art-thou,4.0
 TA,godzilla-minus-zero,3.0
@@ -563,6 +568,10 @@ TA,nirvanna-the-band-the-show-the-movie,4.5
 TA,eternity-2025-1,3.0
 TA,send-help,4.0
 TA,28-years-later-the-bone-temple,2.0
+BC,weapons-2025,3.5
+BC,zootopia-2,2.5
+MF,the-end-of-the-tour,3.5
+MF,apocalypse-now,4.5
 TA,hamnet,4.5
 TA,the-testament-of-ann-lee,4.0
 TA,avatar-fire-and-ash,4.0
