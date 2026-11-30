@@ -191,7 +191,7 @@ def main():
   # Update README.md
   output = f"""Aggregate Letterboxd movie ratings for 2027! <br />
 Last updated on {datetime.datetime.now().strftime('%a %b %d at %I:%M %p')} <br />
-Watchlist can be found [here](https://letterboxd.com/_branzino/list/oscars-2026/)
+Watchlist can be found [here](https://letterboxd.com/_branzino/list/movie-szn-2027/)
 
 ## Leaderboard :trophy:
 {leader}
