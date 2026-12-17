@@ -1,4 +1,5 @@
 user,slug,rating
+BC,wildwood-2026,3.0
 BC,my-neighbor-totoro,4.0
 BC,la-bola-negra,4.0
 BC,elsinore,3.5
@@ -70,8 +71,9 @@ BC,wedding-crashers,4.0
 BC,noah-kahan-out-of-body,3.0
 BC,blade-runner-2049,4.0
 BC,the-end-of-the-tour,4.0
-BC,apocalypse-now,5.0
-CA,sense-and-sensibility-2026,4.0
+CA,wildwood-2026,3.0
+CA,sense-and-sensibility-2026,3.5
+CA,artificial-2026,3.5
 CA,the-weight-2026,3.5
 CA,the-christophers,4.0
 CA,hope-2026,3.5
@@ -87,7 +89,6 @@ CA,the-end-of-oak-street,2.0
 CA,paper-tiger-2026,4.5
 CA,the-shining,5.0
 CA,la-bola-negra,4.5
-CA,wildwood-2026,3.5
 CA,godzilla-minus-zero,3.5
 CA,noroi-the-curse,3.5
 CA,wild-horse-nine,4.0
@@ -142,7 +143,6 @@ CA,fantastic-mr-fox,5.0
 CA,jackass-45,3.5
 CA,the-nice-guys,4.5
 CA,serpents-path,4.0
-CA,chime,4.0
 DN,freakier-friday,3.0
 DN,how-to-train-your-dragon-2025,3.5
 DN,killers-of-the-flower-moon,4.0
@@ -274,6 +274,7 @@ KH,abigail-2024,2.5
 KH,if-2024,2.0
 KH,how-to-date-billy-walsh,1.0
 KH,snack-shack,3.0
+MF,wildwood-2026,4.0
 MF,my-neighbor-totoro,4.0
 MF,la-bola-negra,4.0
 MF,elsinore,3.0
@@ -345,7 +346,6 @@ MF,enemy,3.5
 MF,her,4.5
 MF,idiocracy,3.0
 MF,sicario-2015,3.5
-MF,memoirs-of-a-geisha,2.0
 MT,carry-on-2024,1.0
 MT,wicked-2024,5.0
 MT,interstellar,4.0
@@ -359,6 +359,7 @@ MT,knives-out-2019,3.5
 MT,dune-2021,5.0
 MT,oppenheimer-2023,4.5
 MT,barbie,5.0
+NB,artificial-2026,3.5
 NB,sense-and-sensibility-2026,4.0
 NB,the-drama,3.5
 NB,the-christophers,4.0
@@ -430,7 +431,6 @@ NB,your-name,5.0
 NB,good-morning,4.5
 NB,perfect-blue,4.0
 NB,singin-in-the-rain,4.5
-NB,the-legend-of-ochi,3.0
 RZ,blue-moon-2025,4.0
 RZ,train-dreams,3.5
 RZ,the-secret-agent-2025,5.0
@@ -496,8 +496,10 @@ RZ,longlegs,3.5
 RZ,sing-sing-2023,4.0
 RZ,kinds-of-kindness,3.0
 RZ,challengers,4.0
+TA,club-kid,4.0
+TA,assault-on-precinct-13,3.0
+TA,the-hunger-games-mockingjay-part-1,4.0
 TA,the-hunger-games-catching-fire,5.0
-TA,assault-on-precinct-13,3.5
 TA,the-ides-of-march,4.0
 TA,stand-by-me,4.5
 TA,step-brothers,4.5
@@ -566,6 +568,10 @@ TA,another-round,4.0
 TA,the-hurt-locker,4.5
 TA,the-secret-agent-2025,4.0
 TA,oldboy,4.5
+BC,apocalypse-now,5.0
+CA,chime,4.0
+MF,memoirs-of-a-geisha,2.0
+NB,the-legend-of-ochi,3.0
 TA,barry-lyndon,4.0
 TA,oceans-eleven-2001,3.5
 BC,blood-diamond,3.0
@@ -5354,7 +5360,6 @@ TA,were-the-millers,0.0
 TA,the-conjuring,0.0
 TA,jurassic-world,0.0
 TA,pain-gain,0.0
-TA,the-hunger-games-mockingjay-part-1,0.0
 TA,the-hunger-games-mockingjay-part-2,0.0
 TA,x-men-days-of-future-past,0.0
 TA,finding-dory,0.0
